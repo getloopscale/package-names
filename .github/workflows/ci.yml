@@ -31,6 +31,17 @@ jobs:
           python-version: "3.12"
       - name: npm packages pack
         run: for dir in npm/*/; do npm pack --dry-run "./${dir}"; done
+      # npm rejects a provenance bundle whose repository.url does not name the repository
+      # that built it, so a package without it fails only at publish time on main.
+      - name: npm packages name this repository
+        run: |
+          for dir in npm/*/; do
+            url="$(node -p "(require('./${dir}package.json').repository || {}).url || ''")"
+            if [ "${url}" != "git+https://github.com/getloopscale/package-names.git" ]; then
+              echo "::error file=${dir}package.json::repository.url is '${url}', expected git+https://github.com/getloopscale/package-names.git"
+              exit 1
+            fi
+          done
       - name: PyPI packages build and pass twine check
         run: |
           python -m pip install build==1.6.1 twine==7.0.0

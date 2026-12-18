@@ -4,6 +4,13 @@
   "description": "LoopStore stores files for LoopScale apps. Its JavaScript client is not published yet; the LoopScale CLI covers storage today.",
   "license": "MIT",
   "homepage": "https://www.getloopscale.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getloopscale/package-names.git",
+    "directory": "npm/loopstore"
+  },
   "author": "LoopScale",
-  "files": ["README.md"]
+  "files": [
+    "README.md"
+  ]
 }
