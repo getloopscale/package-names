@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "loopscale"
+version = "0.0.2"
+description = "LoopScale deploys and runs AI agents. The Python SDK for its API is not published yet."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "LoopScale" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://www.getloopscale.com/"

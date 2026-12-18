@@ -1,0 +1,8 @@
+[package]
+name = "loopscale"
+version = "0.0.2"
+edition = "2021"
+description = "LoopScale deploys and runs AI agents. The Rust SDK for its API is not published yet."
+license = "MIT"
+homepage = "https://www.getloopscale.com/"
+readme = "README.md"

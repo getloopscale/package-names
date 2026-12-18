@@ -1,0 +1,9 @@
+{
+  "name": "loopstore",
+  "version": "0.0.2",
+  "description": "LoopStore stores files for LoopScale apps. Its JavaScript client is not published yet; the LoopScale CLI covers storage today.",
+  "license": "MIT",
+  "homepage": "https://www.getloopscale.com/",
+  "author": "LoopScale",
+  "files": ["README.md"]
+}
