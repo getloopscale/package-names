@@ -4,6 +4,13 @@
   "description": "LoopContext gives an AI agent its context, from memory and documents, merged under a token budget. It is not published yet.",
   "license": "MIT",
   "homepage": "https://www.getloopscale.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getloopscale/package-names.git",
+    "directory": "npm/loopcontext"
+  },
   "author": "LoopScale",
-  "files": ["README.md"]
+  "files": [
+    "README.md"
+  ]
 }
