@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "loopcontext"
+version = "0.0.2"
+description = "LoopContext gives an AI agent its context, from memory and documents, merged under a token budget. It is not published yet."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "LoopScale" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://www.getloopscale.com/"

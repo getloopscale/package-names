@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "loopmem"
+version = "0.0.2"
+description = "LoopMem is the memory layer for AI agents. Its Python client is not published yet; the TypeScript SDK is on npm as loopmem."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "LoopScale" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://www.getloopscale.com/"
