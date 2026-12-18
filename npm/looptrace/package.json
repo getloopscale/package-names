@@ -1,0 +1,9 @@
+{
+  "name": "looptrace",
+  "version": "0.0.2",
+  "description": "LoopTrace records AI agent runs as traces. Its JavaScript client is not published yet; the Python client is on PyPI as looptrace.",
+  "license": "MIT",
+  "homepage": "https://www.getloopscale.com/",
+  "author": "LoopScale",
+  "files": ["README.md"]
+}

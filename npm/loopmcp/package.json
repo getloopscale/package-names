@@ -1,0 +1,9 @@
+{
+  "name": "loopmcp",
+  "version": "0.0.2",
+  "description": "LoopMCP is an MCP gateway for LoopScale. Its client package is not published yet.",
+  "license": "MIT",
+  "homepage": "https://www.getloopscale.com/",
+  "author": "LoopScale",
+  "files": ["README.md"]
+}

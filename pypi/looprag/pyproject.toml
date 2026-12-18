@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "looprag"
+version = "0.0.2"
+description = "The RAG engine of LoopScale: it ingests documents and answers with citations. Its Python client is not published yet; a TypeScript client is on npm as looprag."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "LoopScale" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://www.getloopscale.com/"
